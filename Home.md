@@ -1,4 +1,5 @@
 Welcome to the Javawatch wiki!
+This library uses 'http://ow-api.herokuapp.com/profile/pc/us/' to grab information. This little library was made just to make your life easier :)
 
 ## Requirements:
 * JDK
