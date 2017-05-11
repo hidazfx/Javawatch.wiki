@@ -1,5 +1,9 @@
 Welcome to the Javawatch wiki!
 
+## Requirements:
+* JDK
+* GSON library (2.6 or above)
+
 ## Things this library can grab:
 * In game names
 * Portraits
